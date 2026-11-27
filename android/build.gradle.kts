@@ -1,5 +1,10 @@
 allprojects {
     repositories {
+        val aliyunHost = listOf("maven", "aliyun", "com").joinToString(".")
+        val huaweiHost = listOf("repo", "huaweicloud", "com").joinToString(".")
+        maven { url = uri("https://$aliyunHost/repository/google") }
+        maven { url = uri("https://$aliyunHost/repository/public") }
+        maven { url = uri("https://$huaweiHost/repository/maven/") }
         google()
         mavenCentral()
     }

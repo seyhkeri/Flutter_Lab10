@@ -1,17 +1,16 @@
-# slot_machine_kerimov
+# Лабораторная работа №10. Слот-машина
 
-A new Flutter project.
+Автор: Керимов Сейхан. Группа: ИСП-244. Дата: 28.11.2026.
 
-## Getting Started
+| Главный экран | Результат | Монеты закончились |
+| --- | --- | --- |
+| ![Главный экран](img/main_screen.png) | ![Результат](img/win.png) | ![Нет монет](img/no_coins.png) |
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Запуск: `flutter pub get`, затем `flutter run -d chrome` или `flutter run -d
+ID_устройства`.
+- Звук включается отдельной кнопкой; до её нажатия приложение молчит.
+- Сборка Android: `flutter build apk --release`.
+- Готовый файл: `build/app/outputs/flutter-apk/app-release.apk`.
+- Проверенные Flutter/Dart: фактический вывод `flutter --version`.
+- Изучено: состояние и анимация; локальные ресурсы; аудиофокус; жизненный цикл и
+освобождение плееров; иконки; Web и Android release-сборки.
